@@ -1,0 +1,9 @@
+TASK-008 erledigt. Änderungen:
+
+- **`defaultTitle`**: `'Brückner Meisterbetrieb | SHK Nürnberg – Badsanierung, Heizung, Notdienst'`
+- **`description`**: Mit Dreimeister/14-Mitarbeiter-Formulierung
+- **`openGraph.images[0].alt`**: `'Brückner Meisterbetrieb – SHK Nürnberg'`
+- **`localKeywords`**: 8 Keywords (neu: `'Sanitär Nürnberg'`, `'Installateur Nürnberg'`, `'Badumbau Nürnberg'`)
+- `schemaType` und `serviceArea` waren bereits korrekt
+
+Build: ✅ fehlerfrei

@@ -1,0 +1,17 @@
+TASK-033 erledigt. Zusammenfassung:
+
+**Erstellt:**
+- `src/components/funnel/bath-configurator.tsx` – Client Component mit 5-Schritt-Wizard
+- `src/app/(funnel)/konfigurator/page.tsx` – Seite mit SEO Metadata
+- `public/images/konfigurator/` – 4 Unsplash-Stockfotos (modern, klassisch, industrial, barrierefrei)
+
+**Konfigurator-Features:**
+1. **Raumgröße** – Slider (3–20m²), visuelle Raumdarstellung mit proportionaler Größe, 3 Quick-Select-Buttons
+2. **Stil** – 4 Bildkarten (Modern, Klassisch, Industrial, Barrierefrei) mit `ring-2 ring-accent` Selektion
+3. **Ausstattung** – Dusche/Badewanne/Beides als Karten, Doppelwaschtisch/Fußbodenheizung/Handtuchheizkörper als Toggles
+4. **Zusammenfassung** – Übersicht mit Icons, Preisschätzung (ab XX.XXX €), Disclaimer
+5. **Kontakt** – Name, E-Mail, Telefon, optionale Nachricht, DSGVO-Checkbox
+
+Progress-Bar mit 5 Stufen in `bg-accent`, AnimatePresence-Transitions, Zurück/Weiter-Navigation.
+
+`npm run build` ✅ | `npm run lint` ✅ | DOCS.md aktualisiert ✅

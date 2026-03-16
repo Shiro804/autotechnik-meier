@@ -1,0 +1,7 @@
+**TASK-034 erledigt.**
+
+Zusammenfassung:
+- **Neue Datei:** `src/components/sections/energy-calculator.tsx` – Client Component mit drei Eingabefeldern (Wohnfläche 50–500 m², Baujahr-Select, Heizungstyp-Select), Berechnen-Button und drei Ergebnis-Karten (jährliche Einsparung, Förderung bis zu 15.000 €, Amortisationsdauer in Jahren). Disclaimer und CTA-Link zu `/beratung`.
+- **Geändert:** `src/app/(marketing)/leistungen/heizung-waermepumpe/page.tsx` – Rechner-Platzhalter ersetzt durch `<EnergyCalculator />` mit h2 "Energiespar-Rechner: Was sparen Sie mit einer Wärmepumpe?"
+- **Build + Lint:** fehlerfrei
+- **DOCS.md:** aktualisiert (34/42 Tasks, Phase 7 auf 2/3)

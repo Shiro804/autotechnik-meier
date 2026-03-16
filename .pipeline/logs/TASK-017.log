@@ -1,0 +1,9 @@
+TASK-017 abgeschlossen. Änderungen in `src/components/layout/header.tsx`:
+
+1. **Logo**: Zweizeiliger Fallback – `BRÜCKNER` (`font-heading font-bold text-xl tracking-wide`) + `Meisterbetrieb` (`text-xs tracking-widest uppercase text-muted-foreground`)
+2. **Telefon**: Bereits vorhanden, unverändert korrekt (Phone-Icon + `siteConfig.contact.phone`)
+3. **CTA-Button**: Umgestellt von `bg-primary` auf `bg-accent text-accent-foreground hover:bg-accent/90 rounded-md px-4 py-2 font-medium` (Desktop + Mobile)
+4. **Desktop-Dropdown**: `Leistungen`-Item mit `ChevronDown` und CSS-`group-hover`-Dropdown
+5. **Mobile-Dropdown**: Aufklappbar per `openDropdown`-State mit `ChevronDown`-Rotation
+
+Build und Lint: fehlerfrei ✓

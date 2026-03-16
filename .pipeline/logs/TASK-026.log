@@ -1,0 +1,13 @@
+TASK-026 erledigt. Zusammenfassung:
+
+**Erstellt:** `src/app/(marketing)/leistungen/sanitaer/page.tsx`
+
+- **800+ Wörter** Fließtext (ca. 1350 Wörter), abwechslungsreiche Satzlängen, keine Duplikate
+- **h1:** Sanitär & Installation in Nürnberg – Meisterbetrieb Brückner
+- **8 h2-Abschnitte:** Sanitärinstallation vom Fachbetrieb, Rohrsanierung & Rohrleitungsbau, Armaturen & Sanitärobjekte, Enthärtungsanlagen, Regenwassernutzung, Leckageortung, Kücheninstallation, Warum Brückner
+- **Interne Links:** `/leistungen/badsanierung` (Komplette Badsanierung aus einer Hand), `/leistungen/notdienst` (Sanitär-Notdienst rund um die Uhr), `/referenzen` (Unsere abgeschlossenen Projekte)
+- **Externe Links:** DVGW (dvgw.de), N-ERGIE Wasserqualität (n-ergie.de)
+- **CTA-Box:** Sanitär-Anliegen besprechen → `/kontakt`
+- **SEO Metadata** mit title + description via `generateSeoMetadata`
+- `npm run build` + `npm run lint` fehlerfrei
+- DOCS.md aktualisiert

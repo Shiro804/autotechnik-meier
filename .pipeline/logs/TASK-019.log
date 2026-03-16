@@ -1,0 +1,9 @@
+TASK-019 abgeschlossen.
+
+**`src/components/sections/trust-badges.tsx`** erstellt:
+- Server Component (kein `'use client'`)
+- 6 Badges: `Award` Meisterbetrieb seit 1987, `Shield` Innungsmitglied, `Users` 14 Mitarbeiter, `CheckCircle` 2.000+ Projekte, `BadgeCheck` BAFA-zertifiziert, `HandCoins` Festpreisgarantie
+- Grid: `grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6`
+- Hintergrund `bg-secondary` (#F4F1ED Warm-Beige), Icons 32px in `text-accent` (Orange)
+- `SectionWrapper` nicht verwendet – task-spezifisches Padding `py-12` kollidiert mit SectionWrapper-Default `py-16 md:py-24`
+- Build: ✅ fehlerfrei

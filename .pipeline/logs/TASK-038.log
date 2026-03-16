@@ -1,0 +1,10 @@
+Fertig. Zusammenfassung:
+
+**sitemap.ts** — Vollständig neu geschrieben mit 14 statischen Einträgen:
+- `/` → priority 1.0, `weekly`
+- `/leistungen` + 4 Detail-Seiten → priority 0.9, `monthly`
+- `/badausstellung`, `/referenzen`, `/ueber-uns`, `/team`, `/kontakt`, `/konfigurator` → priority 0.7, `monthly`
+- `/impressum`, `/datenschutz` → priority 0.3, `yearly`
+- `/beratung` **nicht** in Sitemap (wird in robots.ts disallowed)
+
+**robots.ts** — `Disallow` auf `['/api/', '/beratung']` geändert (war vorher `/beratung/danke`), Sitemap-URL hardcoded auf `https://www.brueckner-shk.de/sitemap.xml`.

@@ -1,0 +1,11 @@
+Done. Summary of changes to `src/app/(marketing)/leistungen/page.tsx`:
+
+- **h1**: `Unsere Leistungen` (was `SHK-Leistungen in Nürnberg`)
+- **Intro text**: replaced with the specified text
+- **Grid**: `md:grid-cols-2` (was `md:grid-cols-2 lg:grid-cols-3`)
+- **Cards**: restructured from `Link`-wrapper to `div` with `bg-card shadow-md rounded-lg p-6`
+- **Icons**: 32px, `text-accent` (orange) — no circle background
+- **Features list**: rendered with `CheckCircle` icons in `text-accent`
+- **CTA**: separate `<Link>` at card bottom with `text-accent hover:text-accent/80 font-medium`
+- **Meta description**: `{{TASK_DESCRIPTION}}` template artifact replaced with `&`
+- `npm run build` ✅ | `npm run lint` ✅

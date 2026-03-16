@@ -1,0 +1,14 @@
+TASK-027 is complete. Here's what was done:
+
+**Created:** `src/app/(marketing)/leistungen/notdienst/page.tsx`
+
+**Content:**
+- Large orange emergency box at the top with clickable phone link (`0911 54 32 100`) and "24 Stunden · 365 Tage · Innerhalb 60 Minuten vor Ort"
+- h1: "24h Notdienst Sanitär & Heizung in Nürnberg" (cleaned `{{TASK_DESCRIPTION}}` artifact)
+- 8 sections with h2 headings: Rund-um-die-Uhr-Service, Rohrbruch & Wasserschaden, Heizungsausfall, Rohrreinigung, Gasgeruch (with red safety warning box), Kosten-Transparenz, Ablauf (5 steps), Einsatzgebiet (8 locations)
+- 800+ words of unique content with varied sentence lengths
+- **Internal links:** `/leistungen/sanitaer`, `/leistungen/heizung-waermepumpe`, `/kontakt`
+- **External links:** SWM Störungsmeldung, Fachverband SHK Bayern
+- Second orange CTA phone box at the bottom
+- SEO metadata with title/description/OG tags
+- `npm run build` + `npm run lint` both pass clean

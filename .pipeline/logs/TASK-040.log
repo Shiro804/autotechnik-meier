@@ -1,0 +1,7 @@
+TASK-040 erledigt. Die 404-Seite wurde aktualisiert:
+
+- **h1**: `Seite nicht gefunden`
+- **Text**: `Die angeforderte Seite existiert leider nicht. Vielleicht finden Sie hier, was Sie suchen:`
+- **4 Links**: Zurück zur Startseite (`/`), Unsere Leistungen (`/leistungen`), Kontakt aufnehmen (`/kontakt`), Notdienst anrufen (`tel:+4991154321000`)
+- **Design**: Zentriert, "404" als dekorativer Hintergrundtext in `text-accent/30`, Navy-Buttons für Navigation, Orange-Button mit Phone-Icon für den Notdienst-Anruf
+- Build: fehlerfrei

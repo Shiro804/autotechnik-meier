@@ -1,0 +1,14 @@
+TASK-028 erledigt.
+
+**Erstellt:** `src/app/(marketing)/badausstellung/page.tsx`
+
+**Inhalt:**
+- h1: „Unsere Badausstellung in Nürnberg"
+- ~300 Wörter Einleitung (Ausstellungsfläche, Materialien anfassen, 3D-Planung mit Michael Brückner)
+- 4 Abschnitte: Was Sie erwartet (4 Karten für Musterbäder, Armaturen, Fliesen, Duschsysteme), 3D-Badplanung vor Ort, Öffnungszeiten (Mo–Do 07:30–17:00, Fr 07:30–14:00, Sa nach Vereinbarung), Anfahrt (Äußere Sulzbacher Str. 29, 90489 Nürnberg)
+- 3 Bildplatzhalter
+- Interner Link zu `/leistungen/badsanierung`
+- CTA → `/kontakt`
+- SEO Metadata mit OG-Tags
+
+`npm run build` und `npm run lint` fehlerfrei. DOCS.md aktualisiert.

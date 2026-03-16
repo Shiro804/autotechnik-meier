@@ -1,0 +1,5 @@
+TASK-030 erledigt. Zusammenfassung:
+
+- **`src/app/(marketing)/team/page.tsx`** – Komplett neu als `'use client'` Component. Team-Karten aus `teamConfig.members` im 3-Spalten-Grid mit Bildplatzhalter, Name, Rolle (`text-accent`), "Seit X dabei", Bio und Fun-Fact-Box (`bg-secondary`, "Persönlich:" + kursiv). Sektion "Ausbildung bei Brückner" mit Vorteile-Liste, `mailto:`-CTA und Link zu `/ueber-uns`.
+- **`src/app/(marketing)/team/layout.tsx`** – Neu erstellt für SEO Metadata (title: `Unser Team | Brückner Meisterbetrieb Nürnberg`), da Client Components kein `metadata` exportieren können.
+- `npm run build` + `npm run lint` fehlerfrei.

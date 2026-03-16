@@ -1,0 +1,8 @@
+TASK-005 abgeschlossen. `services.config.ts` enthält jetzt 4 vollständige Services:
+
+- **Badsanierung & Badneubau** (slug: `badsanierung`, Icon: `Bath`)
+- **Heizung & Wärmepumpe** (slug: `heizung-waermepumpe`, Icon: `Flame`)
+- **Sanitär & Installation** (slug: `sanitaer`, Icon: `Droplets`)
+- **24h Notdienst** (slug: `notdienst`, Icon: `AlertTriangle`)
+
+Build generiert alle 4 Leistungsdetail-Seiten (`/leistungen/[slug]`) fehlerfrei. `{{TASK_DESCRIPTION}}` wurde als `&` interpretiert.

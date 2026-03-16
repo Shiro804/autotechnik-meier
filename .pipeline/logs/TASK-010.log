@@ -1,0 +1,9 @@
+TASK-010 abgeschlossen. Änderungen:
+
+- **`mainNav`**: Reihenfolge angepasst, `Badausstellung` und `Referenzen` als eigenständige Punkte ergänzt, `Blog` entfernt; Leistungs-Dropdown mit neuen Kurzlabels (`Badsanierung`, `Sanitär`, `Notdienst 24h`)
+- **Footer Spalte 1 „Leistungen"**: abwechslungsreiche Ankertexte (`Badsanierung & Badneubau`, `Sanitärinstallation`, `Notdienst rund um die Uhr`)
+- **Footer Spalte 2 „Unternehmen"**: `Badausstellung besuchen`, `Über unseren Betrieb`, `Referenzen & Projekte`
+- **Footer Spalte 3 „Rechtliches"**: `Kontakt aufnehmen` ergänzt, `Datenschutzerklärung` statt `Datenschutz`; AGB entfernt
+- **`ctaButton.label`**: `'Kostenlose Beratung'` (war `'Kostenlos anfragen'`)
+- `{{TASK_DESCRIPTION}}` Template-Artefakte → `&` ersetzt
+- Build: ✅ fehlerfrei | Lint: ✅ 0 Errors

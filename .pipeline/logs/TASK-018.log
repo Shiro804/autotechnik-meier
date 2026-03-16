@@ -1,0 +1,8 @@
+Fertig. Änderungen in `footer.tsx`:
+
+1. **Logo-Bereich**: `BRÜCKNER MEISTERBETRIEB` (font-heading, bold) + Unterzeile `Ihr SHK-Meisterbetrieb in Nürnberg seit 1987`
+2. **Kontaktdaten**: Telefon `0911 54 32 100` (`tel:+4991154321000`), E-Mail und Adresse aus `siteConfig` – alles als klickbare Links
+3. **Social-Icons**: Instagram + Facebook aus `siteConfig.social`, conditional auf `designConfig.footer.showSocial`, mit `aria-label`
+4. **Nav-Spalten**: unverändert aus `navigationConfig.footerNav.columns` (kein Blog, kein AGB – bereits sauber)
+5. **Copyright**: hardcoded `© 2026 Brückner Meisterbetrieb GmbH. Alle Rechte vorbehalten.`
+6. `npm run build` fehlerfrei

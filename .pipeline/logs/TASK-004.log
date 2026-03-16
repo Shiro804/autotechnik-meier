@@ -1,0 +1,9 @@
+TASK-004 abgeschlossen. Folgende Werte wurden in `src/config/features.config.ts` geändert:
+
+- `references: false` → `true`
+- `seo: false` → `true`
+- `structuredData: false` → `true`
+- `gallery: false` → `true`
+- `googleMaps: false` → `true`
+
+Die `FeatureToggle`-Typfelder `gallery` und `googleMaps` waren bereits aus TASK-001 vorhanden. Build fehlerfrei.

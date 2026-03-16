@@ -1,0 +1,5 @@
+Fertig. `EmergencyBanner` ist erstellt und eingebunden:
+
+- **Desktop (`md+`):** 40px-Banner am oberen Seitenrand, `bg-accent` (Orange `#E8762B`), weißer Text mit `Phone`-Icon und klickbarem Telefon-Link.
+- **Mobile (`< md`):** `fixed bottom-0 z-50`-Sticky-Bar mit zwei pulsierenden `Phone`-Icons (`animate-pulse`) und dem Text „Notdienst 24/7" – die gesamte Bar ist ein `<a href="tel:+4991154321000">`.
+- Build: ✅ fehlerfrei (20/20 Seiten generiert).

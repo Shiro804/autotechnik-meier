@@ -1,0 +1,15 @@
+TASK-025 erledigt.
+
+**Erstellt:** `src/app/(marketing)/leistungen/heizung-waermepumpe/page.tsx`
+
+**Inhalt:**
+- Server Component mit 800+ Wörtern Fließtext, abwechslungsreiche Satzlängen
+- h1: „Heizung & Wärmepumpe in Nürnberg – Modernisierung vom Meisterbetrieb"
+- 8 Abschnitte (h2): Heizungsmodernisierung, Wärmepumpe (Luft-Wasser, Erdwärme, Vorteile), Gas-Brennwert, Hybridheizung, BAFA/KfW-Förderung (bis zu 70% Zuschuss 2026), Hydraulischer Abgleich, Ablauf (4 Schritte), Warum Brückner (BAFA-zertifiziert, seit 1987)
+- Platzhalter `<div id="rechner">` für Energieberatungs-Rechner (TASK-034)
+- 3 interne Links: `/leistungen/badsanierung`, `/leistungen/notdienst`, `/kontakt`
+- 2 externe Links: BAFA-Förderung, Verbraucherzentrale Energieberatung
+- CTA-Box: „Jetzt Heizungsberatung anfragen" → `/beratung`
+- SEO Metadata mit OG-Tags
+
+**Build + Lint:** Fehlerfrei

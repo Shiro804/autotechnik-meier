@@ -1,0 +1,7 @@
+Build passes. DOCS.md is now finalized with the requested structure:
+
+- **Header** updated to `# Projekt-Dokumentation: Brückner Meisterbetrieb` with `Erstellt: 2026-03-07` and `Domain: brueckner-shk.de`
+- **`## Deaktivierte Features`** — new section listing blog, pricing, analytics, newsletter, portfolio all as `false`
+- **`## Abweichungen vom Template`** — new section documenting all structural deviations: static service pages instead of dynamic `[slug]`, new `/badausstellung` and `/konfigurator` pages, and all 6 custom components (EmergencyBanner, TrustBadges, BeforeAfterSlider, BathConfigurator, EnergyCalculator, ServiceAreaMap)
+- **`## Offene Punkte / Platzhalter`** — restructured with priority column, listing HRB-Nummer (Go-Live-Blocker), real photos needed, RESEND_API_KEY, AGB legal review, etc.
+- All 42 tasks documented in the changelog

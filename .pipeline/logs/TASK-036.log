@@ -1,0 +1,9 @@
+TASK-036 erledigt. Änderungen an `src/app/(legal)/impressum/page.tsx`:
+
+- **Firmenname** "Brückner Meisterbetrieb GmbH" aus `siteConfig.company.legalName` nach dem Verantwortlichen eingefügt
+- **Adresse** auf zwei Zeilen aufgeteilt (Straße / PLZ + Stadt)
+- **Telefon** als klickbarer `tel:`-Link, **E-Mail** als `mailto:`-Link
+- **"Verliehen in: Deutschland"** in der Berufsbezeichnung-Sektion ergänzt
+- **OS-Plattform-URL** als anklickbarer externer Link (`target="_blank" rel="noopener noreferrer"`) gerendert statt als Plaintext
+- Zusatz: "Wir sind nicht bereit oder verpflichtet…"-Satz zur Streitschlichtung ergänzt
+- `npm run build` und `npm run lint` fehlerfrei

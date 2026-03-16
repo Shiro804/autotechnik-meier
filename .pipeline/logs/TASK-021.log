@@ -1,0 +1,11 @@
+TASK-021 abgeschlossen. Zusammenfassung der Änderungen:
+
+**`src/components/sections/hero.tsx`**
+- `centered` variant komplett überarbeitet: h1 `Ihr SHK-Meisterbetrieb in Nürnberg` (`font-heading`), Tagline-Zeile in `text-accent`, Beschreibungsabsatz, zwei CTA-Buttons (primär `bg-accent text-white`, sekundär `border-2 border-primary` mit hover-Wechsel)
+- Padding `py-20 md:py-28`, Gradient `from-primary/5 to-transparent`
+- Neues `description?`-Prop; `navigationConfig`-Import entfernt; Default-Variant nutzt jetzt `desc`-Variable statt undefiniertem `sub`
+
+**`src/app/page.tsx`**
+- `<Hero variant="default" />` → `<Hero variant="centered" />` — damit nur ein `<h1>` auf der Startseite existiert
+
+Build: ✅ fehlerfrei

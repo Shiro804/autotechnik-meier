@@ -1,0 +1,1 @@
+TASK-016 war bereits durch TASK-015 umgesetzt: `EmergencyBanner` ist in `layout.tsx` importiert (Zeile 5) und als erstes Kind in `<body>` vor `<Header />` gerendert (Zeile 41). Build ist fehlerfrei.

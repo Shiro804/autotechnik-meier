@@ -1,0 +1,16 @@
+TASK-009 abgeschlossen. Zusammenfassung der Änderungen an `src/config/legal.config.ts`:
+
+| Feld | Alt | Neu |
+|---|---|---|
+| `impressum.responsible` | `Klaus Brückner` | `Thomas Brückner` |
+| `impressum.taxId` | Platzhalter | `DE245678912` |
+| `impressum.registerNumber` | langer Platzhalter | `[HRB-NUMMER]` |
+| `impressum.profession` | `Meister im Installateur- und Heizungsbauerhandwerk` | `Installateur und Heizungsbaumeister` |
+| `impressum.supervisoryAuthority` | mit vollständiger Adresse | `Handwerkskammer Mittelfranken` |
+| `datenschutz.responsiblePerson` | `Klaus Brückner` | `Thomas Brückner` |
+| `datenschutz.dataProtectionOfficer` | `Nicht bestellt (...)` | `''` |
+| `datenschutz.hostingProvider` | `Vercel Inc., ...` | `[HOSTING-ANBIETER]` |
+| `datenschutz.emailProvider` | `Resend Inc., ...` | `Resend (resend.com)` |
+| `datenschutz.analyticsProvider` | `Keine Analytics-Tools im Einsatz` | `''` |
+
+Build erfolgreich. Offene Platzhalter: `[HRB-NUMMER]` und `[HOSTING-ANBIETER]` – bitte nachliefern.

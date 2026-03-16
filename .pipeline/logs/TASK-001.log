@@ -1,0 +1,15 @@
+TASK-001 abgeschlossen. Zusammenfassung der Änderungen:
+
+**`src/config/features.config.ts`**
+- `FeatureToggle`: `gallery: boolean` und `googleMaps: boolean` hinzugefügt
+- Default-Werte `gallery: false`, `googleMaps: false` in `features`-Objekt ergänzt
+
+**`src/types/index.ts`**
+- `TeamMember`: `funFact?: string` und `since?: string` hinzugefügt
+- `SiteConfig.social`: `whatsapp?: string` hinzugefügt
+
+**Nebenfix (pre-existing Fehler):**
+- 3× `LucideIcons as Record<…>` → `as unknown as Record<…>` (leistungen/page, features.tsx, services-grid.tsx)
+- Zod 4 API: `z.literal(true, { errorMap })` → `z.literal(true).refine(…)` in `src/lib/validation.ts`
+
+Build und Lint: fehlerfrei.

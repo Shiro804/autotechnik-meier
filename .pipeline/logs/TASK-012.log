@@ -1,0 +1,11 @@
+TASK-012 abgeschlossen. Änderungen in `src/config/funnel.config.ts`:
+
+- `title` → `'Kostenlose Beratung anfragen'`
+- `subtitle` → `'Wählen Sie Ihr Anliegen und wir melden uns innerhalb von 24 Stunden bei Ihnen.'`
+- Step-1-Labels gekürzt: `'Badsanierung'`, `'Sanitär'`, `'Notdienst'`; `{{TASK_DESCRIPTION}}`-Artefakt in Heizung-Label zu `&` bereinigt
+- Nachricht-Feld-Label: `'Ihre Nachricht'`
+- `thankYou.subtitle` um Telefonnummer ergänzt (`0911 54 32 100`)
+- `floatingCta.label` → `'Kostenlose Beratung'`
+- `stickyHeaderCta.label` → `'Beratung anfragen'`
+
+Build: ✅ fehlerfrei

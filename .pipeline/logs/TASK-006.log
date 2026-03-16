@@ -1,0 +1,6 @@
+Fertig. Zusammenfassung:
+
+- `TeamMember` hatte bereits `funFact?` und `since?` aus TASK-001 – kein Eingriff nötig
+- `team.config.ts`: 3 Mitglieder eingetragen (Thomas Brückner, Michael Brückner, Sandra Wiegand) mit `showEmail: false`, `showPhone: false`
+- `{{TASK_DESCRIPTION}}`-Artefakte in den Rollen durch `&` ersetzt
+- Build: ✅ fehlerfrei

@@ -1,0 +1,10 @@
+Done. Here's what was changed in `src/app/page.tsx`:
+
+- **Added** `TrustBadges` import and placed it directly after `<Hero />`
+- **Removed** `BlogPreview` import and its `{features.blog && <BlogPreview />}` block
+- **Added** `export const metadata` with the specified `title`, `description`, `openGraph`, and `twitter` fields
+- **Kept** `<Stats />` (meaningful numbers: 2.000+ Kunden, 35+ Jahre, 500+ Badsanierungen, 14 Fachkräfte)
+
+Section order: Hero → TrustBadges → Stats → ServicesGrid → Testimonials → CtaBanner → Faq → ContactSection
+
+Build and lint both pass cleanly.

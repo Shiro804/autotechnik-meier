@@ -1,0 +1,6 @@
+TASK-020 abgeschlossen. Änderungen in `src/components/sections/faq.tsx`:
+
+- **7 neue FAQ-Einträge** ersetzt die alten 4 (Badsanierungskosten, Heizungstausch, BEG-Förderung 2026, Notdienst-Reaktionszeit, Wochenenddienst, Baustellenvorbereitung, Aufräumen)
+- **Titel** `'Häufige Fragen'` + neuer **Untertitel** `'Antworten auf die wichtigsten Fragen rund um Sanitär, Heizung und Badsanierung'`
+- **Akkordeon-Design**: Plus/Minus-Icon aus lucide-react (Minus in `text-accent`, Plus in `text-muted-foreground`) statt ChevronDown; offenes Element mit `border-l-4 border-l-accent` (nur linker Rand in Orange)
+- **Section-Hintergrund**: `bg-background` (weiß) via `SectionWrapper background="default"`

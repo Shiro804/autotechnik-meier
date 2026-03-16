@@ -1,0 +1,11 @@
+TASK-032 erledigt.
+
+**Geänderte Dateien:**
+- `src/app/(marketing)/kontakt/page.tsx` – Kontaktseite komplett neu gestaltet mit Zwei-Spalten-Layout
+- `src/components/forms/contact-form.tsx` – Betreff-Feld von Text-Input auf Select-Dropdown umgestellt (Badsanierung/Heizung/Sanitär/Notdienst/Sonstiges)
+- `DOCS.md` – Aktualisiert (32/42 Tasks, Phase 6 abgeschlossen)
+
+**Inhalt:**
+- **Links:** Kontaktformular (Name, E-Mail, Telefon, Betreff-Select, Nachricht, DSGVO-Checkbox)
+- **Rechts:** Kontaktdaten mit Icons (Adresse, Telefon, E-Mail, WhatsApp), Öffnungszeiten, Karten-Platzhalter für TASK-035
+- `npm run build` + `npm run lint` fehlerfrei

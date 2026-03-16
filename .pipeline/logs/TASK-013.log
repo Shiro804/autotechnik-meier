@@ -1,0 +1,12 @@
+TASK-013 erledigt.
+
+**Änderungen:**
+- `src/app/globals.css`: `:root`-Block auf Brückner-Farbpalette aktualisiert
+  - `--foreground`/`--card-foreground`/`--primary`: Navy `#1C2B39`
+  - `--primary-dark`: `#111C26`
+  - `--muted`/`--secondary`: Warm-Beige `#F4F1ED`
+  - `--secondary-foreground`: Navy `#1C2B39` (statt vorher Weiß)
+  - `--accent`/`--ring`: Orange `#E8762B`
+  - `--border`: `#E5E2DE`
+- `tailwind.config.ts`: Bereits korrekt mit `secondary.foreground` und `accent.foreground` — keine Änderung nötig
+- Build: ✅ fehlerfrei

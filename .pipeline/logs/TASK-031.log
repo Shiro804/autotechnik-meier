@@ -1,0 +1,11 @@
+TASK-031 erledigt. Zusammenfassung:
+
+**Neue Dateien:**
+- `src/components/shared/before-after-slider.tsx` – Client Component mit Pointer Events, `clip-path`-basiertem Bildvergleich, Chevron-Handle (weiß, rund), Keyboard-Navigation (Pfeiltasten) und ARIA-Slider-Rolle
+- 10 Stockfotos unter `public/images/referenzen/` (Unsplash)
+
+**Geänderte Dateien:**
+- `src/app/(marketing)/referenzen/page.tsx` – Komplett neu mit 5 Projektkarten (Familienbad, Wärmepumpe, Gäste-WC, Rohrsanierung, Seniorenbad), je mit BeforeAfterSlider + Details (Umfang/Dauer-Badges), CTA-Box und internem Link zu `/leistungen/badsanierung`
+- `DOCS.md` – Status aktualisiert (31/42, 74%)
+
+**Build + Lint:** Fehlerfrei

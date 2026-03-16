@@ -1,0 +1,11 @@
+TASK-003 abgeschlossen. Farben in `src/config/theme.config.ts` gesetzt:
+
+- `primary` / `foreground` / `cardForeground`: `#1C2B39` (Navy)
+- `primaryDark`: `#111C26`
+- `secondary` / `muted`: `#F4F1ED` (Warm-Beige)
+- `accent`: `#E8762B` (Orange)
+- `mutedForeground`: `#6B7280`
+- `border`: `#E5E2DE`
+- `designPreset`: bleibt `'corporate'`
+
+Build läuft fehlerfrei.

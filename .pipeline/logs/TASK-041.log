@@ -1,0 +1,11 @@
+Both build and lint pass cleanly. Everything is in order:
+
+**TASK-041 Ergebnis:**
+
+- **Vollscan** aller `src/`-Dateien mit 15+ Suchmustern abgeschlossen
+- **0 neue Platzhalter** gefunden — Codebase ist produktionsbereit
+- Einziger verbleibender Platzhalter: `legal.config.ts:11 → registerNumber: '[HRB-NUMMER – bitte beim Amtsgericht Nürnberg nachschlagen]'` — bereits in DOCS.md als "Offene Frage" dokumentiert (Kundendaten erforderlich)
+- False Positives korrekt ignoriert: HTML-`placeholder`-Attribute in Formularfeldern (`Max Mustermann`, `max@beispiel.de`, `ihre@email.de`) und das deutsche Wort `Musterbäder`
+- `npm run build` fehlerfrei (22 Seiten statisch generiert)
+- `npm run lint` fehlerfrei
+- DOCS.md enthält bereits den vollständigen TASK-041-Eintrag

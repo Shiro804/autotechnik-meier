@@ -1,0 +1,13 @@
+TASK-039 ist abgeschlossen. Zusammenfassung:
+
+**Geändert:** `src/components/seo/structured-data.tsx`
+
+- Schema-Typ auf `HomeAndConstructionBusiness` umgestellt
+- Vollständige Pflichtfelder ergänzt: `image`, `priceRange`, `geo` (GeoCoordinates), `openingHoursSpecification` (Mo–Do 07:30–17:00, Fr 07:30–14:00), `areaServed` (4 Städte), `aggregateRating` (4.8 / 280 Bewertungen), `sameAs` (Instagram + Facebook)
+- Unused `type`-Prop und `siteConfig`/`seoConfig`-Imports entfernt (alle Werte jetzt explizit/hardcoded lt. Task-Vorgabe)
+
+**Keine Änderungen nötig** an:
+- `src/lib/seo.ts` — OG, Twitter Card und `icons` waren bereits korrekt
+- `src/config/features.config.ts` — `seo: true` und `structuredData: true` bereits gesetzt
+
+Build und Lint: fehlerfrei ✅

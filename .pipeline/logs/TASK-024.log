@@ -1,0 +1,14 @@
+TASK-024 erledigt. Zusammenfassung:
+
+**Erstellt:** `src/app/(marketing)/leistungen/badsanierung/page.tsx`
+
+**Inhalt (1139 Wörter):**
+- h1: „Badsanierung in Nürnberg – Ihr Traumbad vom Meisterbetrieb"
+- 8 Abschnitte mit h2: Komplettleistung, Leistungen (4 Karten: 3D-Planung, Fliesen, Sanitär, Elektro), Barrierefreiheit, Festpreisgarantie, Ablauf (5 Schritte), Warum Brückner (8 USPs), Kosten, Badausstellung
+- **Interne Links:** `/badausstellung`, `/kontakt`, `/leistungen/sanitaer`
+- **Externe Links:** HWK Mittelfranken, KfW-Förderung barrierefreier Umbau
+- **CTAs:** Beratung anfragen → `/beratung`, Bad konfigurieren → `/konfigurator`
+- SEO Metadata mit OG-Tags via `generateSeoMetadata()`
+- Statische Route hat Vorrang vor `[slug]`
+
+**Build:** ✅ | **Lint:** ✅

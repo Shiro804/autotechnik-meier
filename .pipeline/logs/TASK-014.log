@@ -1,0 +1,5 @@
+Erledigt:
+
+- `src/app/layout.tsx`: `Playfair_Display` → `Outfit` (mit weights `['400', '500', '600', '700']`)
+- `src/lib/seo.ts`: `icons: { icon: '/favicon.ico', apple: '/apple-touch-icon.png' }` im Rückgabe-Objekt von `generateSeoMetadata()` ergänzt
+- Build: ✅ fehlerfrei (20/20 Seiten)

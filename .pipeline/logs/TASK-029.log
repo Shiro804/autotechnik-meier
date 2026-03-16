@@ -1,0 +1,12 @@
+TASK-029 erledigt.
+
+**Zusammenfassung:**
+- `src/app/(marketing)/ueber-uns/page.tsx` komplett neu geschrieben (Server Component, ~500 Wörter)
+- **4 Abschnitte**: Unsere Geschichte, Unsere Werte, Was uns auszeichnet (6 Karten-Grid), Unser Einzugsgebiet (5 Orte als Badges)
+- **Bildplatzhalter**: Team-Foto + Werkstatt-Foto
+- **Interne Links**: `/team`, `/referenzen`, `/badausstellung`
+- **Externer Link**: HWK Mittelfranken
+- **CTA-Box** mit Kontaktlink
+- **SEO Metadata** mit Title, Description, OG-Tags
+- `npm run build` + `npm run lint` fehlerfrei
+- DOCS.md aktualisiert (29/42 Tasks, Phase 6: 2/5)

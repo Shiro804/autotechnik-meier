@@ -1,0 +1,218 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Design Tokens ───────────────────────────────────────────────── */
+/* AutoTechnik Meier: Bold Industrial Orange + Dark                    */
+
+:root {
+  --background: #FAFAF9;
+  --foreground: #1C1917;
+  --muted: #F5F5F4;
+  --muted-foreground: #57534E;
+  --card: #FFFFFF;
+  --card-foreground: #1C1917;
+  --primary: #EA580C;
+  --primary-dark: #C2410C;
+  --primary-foreground: #FFFFFF;
+  --secondary: #1C1917;
+  --secondary-foreground: #FAFAF9;
+  --accent: #F97316;
+  --accent-foreground: #FFFFFF;
+  --border: #D6D3D1;
+  --ring: #EA580C;
+  --radius: 0.25rem;
+
+  /* Brand-specific tokens */
+  --orange: #EA580C;
+  --orange-light: #F97316;
+  --orange-dark: #C2410C;
+  --slate: #292524;
+  --warm-gray: #F5F5F4;
+  --concrete: #E7E5E4;
+  --charcoal: #1C1917;
+  --workshop-dark: #0C0A09;
+}
+
+/* ─── Base Styles ─────────────────────────────────────────────────── */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+::selection {
+  background-color: var(--orange);
+  color: var(--primary-foreground);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+/* ─── Industrial Textures & Patterns ─────────────────────────────── */
+
+.bg-grain {
+  position: relative;
+}
+
+.bg-grain::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 1;
+}
+
+.bg-blueprint {
+  background-image:
+    linear-gradient(rgba(234, 88, 12, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(234, 88, 12, 0.04) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.bg-concrete-texture {
+  background-image:
+    radial-gradient(circle at 20% 50%, rgba(0,0,0,0.02) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(0,0,0,0.015) 0%, transparent 50%),
+    radial-gradient(circle at 50% 80%, rgba(0,0,0,0.02) 0%, transparent 40%);
+}
+
+/* ─── Accent Lines ───────────────────────────────────────────────── */
+
+.ruler-line {
+  position: relative;
+}
+
+.ruler-line::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: var(--orange);
+  margin-top: 12px;
+}
+
+.ruler-line-center::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ─── Badge Effect ───────────────────────────────────────────────── */
+
+.meister-stamp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid var(--orange);
+  border-radius: 50%;
+  padding: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--orange);
+  transform: rotate(-8deg);
+  box-shadow:
+    inset 0 0 0 2px transparent,
+    0 0 0 1px var(--orange);
+}
+
+/* ─── Industrial Divider ─────────────────────────────────────────── */
+
+.divider-industrial {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.divider-industrial::before,
+.divider-industrial::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.divider-industrial::before {
+  max-width: 80px;
+}
+
+/* ─── Heavy Border Card (Workshop Style) ─────────────────────────── */
+
+.card-workshop {
+  border: 2px solid var(--border);
+  border-bottom-width: 4px;
+  transition: all 200ms ease;
+}
+
+.card-workshop:hover {
+  border-color: var(--orange);
+  transform: translateY(-2px);
+}
+
+/* ─── Orange Gradient ────────────────────────────────────────────── */
+
+.bg-copper-gradient {
+  background: linear-gradient(135deg, var(--orange-dark), var(--orange), var(--orange-light));
+}
+
+/* ─── Animated Keyframes ─────────────────────────────────────────── */
+
+@keyframes wrench-turn {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-15deg); }
+  75% { transform: rotate(15deg); }
+}
+
+@keyframes stamp-in {
+  0% { transform: rotate(-8deg) scale(1.5); opacity: 0; }
+  60% { transform: rotate(-8deg) scale(0.95); opacity: 1; }
+  100% { transform: rotate(-8deg) scale(1); opacity: 1; }
+}
+
+@keyframes slot-in-left {
+  from { transform: translateX(-40px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slot-in-right {
+  from { transform: translateX(40px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slot-in-up {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes build-up {
+  from { transform: scaleY(0); transform-origin: bottom; }
+  to { transform: scaleY(1); transform-origin: bottom; }
+}
+
+.animate-wrench {
+  animation: wrench-turn 3s ease-in-out infinite;
+}
+
+.animate-stamp {
+  animation: stamp-in 0.6s ease-out forwards;
+}
+
+/* ─── Reduced Motion ─────────────────────────────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-wrench,
+  .animate-stamp {
+    animation: none;
+  }
+}

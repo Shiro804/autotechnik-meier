@@ -1,0 +1,10 @@
+Fertig. Änderungen in `design.config.ts`:
+
+| Feld | Vorher | Nachher |
+|---|---|---|
+| `header.logoType` | `'text'` | `'image'` |
+| `hero.variant` | `'default'` | `'centered'` |
+| `sections.servicesColumns` | `3` | `4` |
+| `sections.cardStyle` | `'bordered'` | `'shadow'` |
+
+Alle anderen Task-Zielwerte waren bereits korrekt. Build: ✅

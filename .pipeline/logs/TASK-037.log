@@ -1,0 +1,9 @@
+TASK-037 abgeschlossen. Die Datenschutzerklärung unter `/datenschutz` ist jetzt vollständig DSGVO-konform implementiert mit:
+
+- **10 Abschnitte** als h2: Verantwortlicher, Ihre Rechte, Datenerfassung, Kontaktformular, Cookie-Consent, Hosting, E-Mail-Versand, OpenStreetMap, SSL-Verschlüsselung, Änderungsvorbehalt
+- **Rechtsgrundlagen** korrekt angegeben (Art. 6 Abs. 1 lit. b/f/a/c DSGVO, Art. 7, Art. 28)
+- **Aufsichtsbehörde** BayLDA Ansbach mit Link zu lda.bayern.de
+- **OpenStreetMap-Abschnitt** mit Consent-Hinweis (entsprechend der bereits implementierten Karte)
+- **Resend als AVV-Dienstleister** (Art. 28 DSGVO) dokumentiert
+- `noIndex: true` gesetzt (Legal-Seite)
+- `npm run build` fehlerfrei

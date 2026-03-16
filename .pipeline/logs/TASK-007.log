@@ -1,0 +1,6 @@
+Fertig. Zusammenfassung:
+
+- **`src/config/testimonials.config.ts`**: Array auf 4 Bewertungen ersetzt (Familie Eckstein, Gerhard K., Petra & Jörg S., Hausverwaltung Riedel)
+- `{{TASK_DESCRIPTION}}`-Artefakt im dritten Namen bereinigt zu `'Petra & Jörg S.'`
+- `averageRating: 4.8`, `totalReviews: 280`, `googleReviewsUrl: 'https://g.page/brueckner-shk'` gesetzt
+- Build erfolgreich

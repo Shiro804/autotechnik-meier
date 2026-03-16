@@ -1,0 +1,6 @@
+TASK-035 erledigt.
+
+**Zusammenfassung:**
+- **Neu:** `src/components/sections/service-area-map.tsx` – Client Component mit DSGVO-konformem Consent-Layer. Zeigt zunächst einen Platzhalter mit MapPin-Icon und Datenschutz-Hinweis. Nach Klick auf "Karte anzeigen" wird ein OpenStreetMap-iframe geladen (Bbox Nürnberg/Fürth/Erlangen, Marker auf Äußere Sulzbacher Str. 29). Overlay zeigt die fünf Einsatzgebiet-Städte, darunter der Hinweis "Innerhalb von 45 Minuten bei Ihnen."
+- **Geändert:** `src/app/(marketing)/kontakt/page.tsx` – Karten-Platzhalter durch `<ServiceAreaMap />` ersetzt
+- `npm run build` + `npm run lint` fehlerfrei
